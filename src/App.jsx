@@ -71,7 +71,7 @@ function App() {
 
         <section className="model-container">
 
-          <Canvas camera={{ position: [0, 0, 4.5], fov: 45 }}>
+          <Canvas camera={{ position: [0, 0, 5], fov: 45 }}>
 
             <Suspense fallback={null}>
 
@@ -84,7 +84,7 @@ function App() {
 
               <Environment preset="studio" />
 
-              <HeadphoneModel color={color} />
+              <HeadphoneModel />
 
               <ContactShadows
                 position={[0, -1.3, 0]}
@@ -96,6 +96,8 @@ function App() {
               <OrbitControls
                 enablePan={false}
                 enableZoom={true}
+                autoRotate={true}
+                autoRotateSpeed={1.5}
                 minDistance={3}
                 maxDistance={7}
                 maxPolarAngle={Math.PI / 1.7}
